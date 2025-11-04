@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/babayanga123-gif/reactLearning.git/static/css/main.264174df.css",
+    "main.js": "/babayanga123-gif/reactLearning.git/static/js/main.d2edcc74.js",
+    "static/js/453.11936110.chunk.js": "/babayanga123-gif/reactLearning.git/static/js/453.11936110.chunk.js",
+    "index.html": "/babayanga123-gif/reactLearning.git/index.html",
+    "main.264174df.css.map": "/babayanga123-gif/reactLearning.git/static/css/main.264174df.css.map",
+    "main.d2edcc74.js.map": "/babayanga123-gif/reactLearning.git/static/js/main.d2edcc74.js.map",
+    "453.11936110.chunk.js.map": "/babayanga123-gif/reactLearning.git/static/js/453.11936110.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.264174df.css",
+    "static/js/main.d2edcc74.js"
+  ]
+}
